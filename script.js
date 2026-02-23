@@ -27,3 +27,11 @@ function tenEl() {
     }
 }
 tenEl()
+
+//bonus
+
+const bottoneEl = document.getElementById('bottone')
+bottoneEl.addEventListener('click', function () { //aggiungo un evento al click
+    ulEl.innerHTML = ''
+    tenEl()
+})
