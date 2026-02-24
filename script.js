@@ -21,6 +21,7 @@ function tenEl() {
 
         }).then(function (data) {   //Prendo il singolo dato
             const liEl = document.createElement('li')  //Creo elemento li
+            liEl.classList.add('bg-body-secondary', 'mt-1','mx-3', 'rounded-2', 'border', 'border-dark-subtle')    //classi bootstrap
             liEl.append(data.response)    //Appendo il dato response dentro li 
             ulEl.appendChild(liEl)     //Appendo i li creati all'interno dell'ul
         })
